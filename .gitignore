@@ -1,0 +1,23 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+._*
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Mathematica backup files
+*.nb~
+*.nb.bak
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary directories
+temp/
+tmp/
+
